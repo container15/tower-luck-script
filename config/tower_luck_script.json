@@ -1,0 +1,7 @@
+{
+  "package": "tower-luck-script",
+  "target": "Tower Of Luck",
+  "version": "v2.7.6",
+  "arch": "x86_64",
+  "salt": "dfbc32"
+}
